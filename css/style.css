@@ -1,0 +1,152 @@
+/* Reset e fontes */
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', sans-serif; 
+}
+
+body { 
+    background: #f5f5f5; 
+    color: #333; 
+    line-height: 1.6; 
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* Menu fixo no topo */
+header { 
+    position: fixed; 
+    top: 0; 
+    width: 100%; 
+    background: #2c3e50; 
+    z-index: 1000; 
+}
+
+nav ul { 
+    display: flex; 
+    justify-content: center; 
+    list-style: none; 
+    padding: 15px; 
+    gap: 30px; 
+}
+
+nav a { 
+    color: white; 
+    font-weight: bold; 
+    padding: 5px 10px; 
+    transition: 0.3s; 
+}
+
+nav a:hover, nav a.active { background: #e74c3c; border-radius: 5px; }
+
+/* Espaço para conteúdo abaixo do menu fixo */
+main { 
+    margin-top: 100px; 
+    max-width: 900px; 
+    margin-left: auto; 
+    margin-right: auto; 
+    padding: 20px; }
+
+/* Seção Sobre mim */
+.intro { text-align: center; }
+
+/* Cards para tópicos */
+.intro h2 { margin-top: 0px; margin-bottom: 10px; color: #e74c3c; }
+.card-section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+/* Título do Portfólio centralizado */
+.portfolio h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Lista dentro dos cards */
+.card-section ul { 
+    list-style: disc; 
+    padding-left: 20px; 
+}
+
+/* Portfólio em cards */
+.cards { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 20px; 
+    justify-content: center; 
+    margin-top: 20px; 
+}
+/* Estilo dos cards */
+.card { 
+    background: white; 
+    padding: 20px; 
+    border-radius: 10px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+    width: 900px; 
+    text-align: center; 
+    transition: transform 0.3s; 
+}
+
+.card:hover { transform: translateY(-5px); }
+
+.card a { 
+    color: #e74c3c; 
+    font-weight: bold; 
+}
+
+/* Formulário contato */
+form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+    background: white; 
+    padding: 30px; 
+    border-radius: 10px; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+}
+/* Inputs e textarea */
+input, textarea { 
+    padding: 10px; 
+    border-radius: 5px; 
+    border: 1px solid #ccc; 
+    font-size: 1em; 
+}
+
+input:focus, textarea:focus { border-color: #e74c3c; outline: none; }
+/* Botão enviar */
+button { 
+    padding: 12px; 
+    border: none; 
+    border-radius: 5px; 
+    background: #e74c3c; 
+    color: white; 
+    font-size: 1em; 
+    cursor: pointer; 
+    transition: 0.3s; 
+}
+
+button:hover { background: #c0392b; }
+
+/* Título do formulario centralizado */
+.contato h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Imagens nos cards do portfólio */
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* Responsividade */
+@media(max-width: 600px) {
+    .cards { flex-direction: column; align-items: center; }
+}
